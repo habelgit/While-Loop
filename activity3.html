@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JavaScript While Loop</title>
+    </head>
+
+    <body>
+        <h1>JavaScript While Loop</h1>
+        <p id="number"></p>
+        <script>
+            var i = 0;
+            var text = "";
+
+            while (i<10) {
+                text += "<br> The number is: " + i;
+                i++; 
+            }
+
+            document.getElementById("number").innerHTML = text;
+        </script>
+    </body>
+</html>
